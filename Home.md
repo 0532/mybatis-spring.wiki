@@ -1,1 +1,1 @@
-Welcome to the mybatis-spring wiki!
+Welcome to the mybatis-spring Doc wiki!
